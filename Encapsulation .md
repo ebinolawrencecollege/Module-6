@@ -24,6 +24,25 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 
 ## 💻 Program
 
+```python
+class Rectangle:
+    def __init__(self, length, breadth):
+        self.__length = length
+        self.__breadth = breadth
+        print("Length:", self.__length)
+        print("Breadth:", self.__breadth)
+
+
+rect = Rectangle(20, 10)
+```
+
 ## Output
 
+```
+Length: 20
+Breadth: 10
+```
+
 ## Result
+
+Thus, the program was written and executed successfully, and the output was verified.
